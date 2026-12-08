@@ -12,13 +12,13 @@
 </p>
 
 
-## Overview
+## 🔍 Overview
 
 This project investigates a collaborative framework for outpatient department-level triage, combining structured probabilistic prediction with LLM-based interactive information acquisition.
 
 The framework integrates **Jev** and large language models (LLMs) to identify appropriate clinical departments from patient consultations. Rather than relying solely on an initial description, it dynamically acquires additional information through multi-turn inquiry and uses a decision-based mechanism to determine whether the final department prediction should be retained or delegated to an independent LLM selector.
 
-## Method
+## 🧠 Method
 
 ### System 1: Structured Probabilistic Prediction
 
@@ -41,7 +41,7 @@ The LLM-based doctor model manages the information acquisition process:
 
 After inquiry stops, the second-layer decision table determines the final prediction source. If a transfer is triggered, an independent LLM selector makes its own department prediction based on the same publicly available dialogue and mapping evidence.
 
-## Framework
+## ⚙ Framework
 
 The overall workflow consists of three major stages:
 
@@ -49,7 +49,7 @@ The overall workflow consists of three major stages:
 2. **Structured Prediction:** Jev updates its department probability distribution using the accumulated dialogue and historical mapping evidence.
 3. **Final Decision:** The transfer decision table determines whether Jev's prediction is retained or an independent LLM selector takes over.
 
-## Experimental Results
+## 📊 Experimental Results
 
 We evaluate the framework on the same 200 consultation cases using two different LLM configurations: GPT and Flash.
 
@@ -67,7 +67,7 @@ Both configurations share the same department list, first-layer mapping, workflo
 
 The two configurations generate their own consultation dialogues. Therefore, differences in final performance reflect the combined effects of inquiry, stopping decisions, and final department selection.
 
-## Repository Structure
+## 📂 Repository Structure
 
 The project is organized into the following components:
 
@@ -81,7 +81,7 @@ The project is organized into the following components:
 
 Detailed implementation and reproduction instructions will be provided alongside the corresponding project files.
 
-## Reproducibility
+## 🚀 Reproducibility
 
 The project supports offline replay of the archived 200-case experiments without making additional model API calls.
 
@@ -89,16 +89,16 @@ Online inference requires the corresponding Jev and LLM service credentials, tog
 
 See the project documentation for environment setup, API configuration, and execution instructions.
 
-## Data Availability
+## 📚 Data Availability
 
 The research data include consultation records and historical clinical department labels. The redistribution authorization of the original data sources has not yet been verified.
 
 Consequently, raw patient records and derived data artifacts are not released through this public repository pending authorization and privacy review.
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This project is intended for research purposes only. It is not designed to replace professional medical judgment or serve as an autonomous clinical decision-making system.
 
-## Citation
+## 📖 Citation
 
 Citation information will be added when the associated research paper becomes available.
